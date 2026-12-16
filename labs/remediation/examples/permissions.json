@@ -1,0 +1,25 @@
+{
+  "exercise": "Disposable synthetic file",
+  "steps": [
+    {
+      "step": "Baseline",
+      "mode": "0644"
+    },
+    {
+      "step": "Restrict",
+      "mode": "0600"
+    },
+    {
+      "step": "Rehearse rollback",
+      "mode": "0644"
+    },
+    {
+      "step": "Reapply",
+      "mode": "0600"
+    }
+  ],
+  "sha256": "a7c5f7dcdfc9beb6b5a46699c7c9d7982d2d0bcfcab72a1e1a2c9f589c100866",
+  "owner_read": true,
+  "content_preserved": true,
+  "removed": true
+}

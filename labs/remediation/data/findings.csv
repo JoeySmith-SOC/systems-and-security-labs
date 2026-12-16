@@ -1,0 +1,6 @@
+id,system,owner,cvss,exposure,known_exploitation,impact,change,fresh_check,covered,cleared,healthy
+LAB-11,Internal file server,Storage,10.0,internal,no,high,planned,no,no,no,no
+LAB-12,Production web server,Web operations,9.8,public,yes,critical,mitigated,no,no,no,yes
+LAB-13,Development server,Engineering,9.8,isolated,no,moderate,triage,no,no,no,no
+LAB-14,Employee workstation,Desktop support,7.5,internal,yes,moderate,applied,yes,no,yes,yes
+LAB-15,Domain controller,Identity services,8.1,internal,yes,critical,applied,yes,yes,yes,yes

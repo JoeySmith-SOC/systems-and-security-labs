@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "labs": [
+    {
+      "slug": "access-review",
+      "title": "Identity access review",
+      "summary": "Compare six fictional accounts with role policy and time-limited exceptions.",
+      "reviewed": true
+    },
+    {
+      "slug": "remediation",
+      "title": "Linux permissions and remediation",
+      "summary": "Test rollback on a disposable report and review five fictional findings.",
+      "reviewed": true
+    }
+  ]
+}

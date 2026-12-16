@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-12-16",
+  "roles": {
+    "reader": [
+      "view"
+    ],
+    "editor": [
+      "view",
+      "edit"
+    ]
+  },
+  "accounts": [
+    {
+      "id": "A01",
+      "status": "active",
+      "role": "reader",
+      "assigned": [
+        "view"
+      ]
+    },
+    {
+      "id": "A02",
+      "status": "active",
+      "role": "reader",
+      "assigned": [
+        "view",
+        "export"
+      ]
+    },
+    {
+      "id": "A03",
+      "status": "inactive",
+      "role": "reader",
+      "assigned": [
+        "view"
+      ]
+    },
+    {
+      "id": "A04",
+      "status": "active",
+      "role": "editor",
+      "assigned": [
+        "view"
+      ]
+    },
+    {
+      "id": "A05",
+      "status": "active",
+      "role": "reader",
+      "assigned": [
+        "view",
+        "export"
+      ],
+      "exceptions": [
+        {
+          "permission": "export",
+          "approval": "EX-05",
+          "through": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "status": "active",
+      "role": "reader",
+      "assigned": [
+        "view",
+        "edit"
+      ],
+      "exceptions": [
+        {
+          "permission": "edit",
+          "approval": "EX-06",
+          "through": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Systems and Security Labs
 
-**Joseph Smith** · [Résumé and interactive projects](https://joeydunham.com)
+**Joseph Dunham** · [Portfolio](https://joeydunham.com/) · [Case studies](https://joeydunham.com/projects/)
 
 A collection of small, reproducible IT infrastructure and security projects. Each entry starts with a decision, shows what changed and explains how to check the result.
 
@@ -10,6 +10,7 @@ A collection of small, reproducible IT infrastructure and security projects. Eac
 | --- | --- | --- |
 | [Linux report permissions](labs/remediation/docs/change.md) | Can I narrow access without breaking the owner's workflow? | [Mode changes and integrity check](labs/remediation/examples/permissions.json) |
 | [Vulnerability remediation](labs/remediation/docs/decisions.md) | Which findings deserve attention first, and which fixes can be closed? | [Five-system review](labs/remediation/examples/queue.md) |
+| [Identity access review](labs/access-review/) | Which account permissions need an owner decision? | [Six fictional accounts](labs/access-review/examples/review.md) |
 
 ### Try the first lab
 
@@ -26,7 +27,18 @@ The starter prints a local readiness summary, changes the permissions of one dis
 
 [Read the walkthrough](labs/remediation/README.md) · [Review the code](labs/remediation/lab.py) · [Inspect the tests](labs/remediation/tests/test_lab.py)
 
-To test the project generator separately, run `python3 -m unittest discover -s tools -v` from the repository root.
+### Review six accounts
+
+From the repository root, try the read-only [access review](labs/access-review/) with Python 3.9 or later.
+
+```sh
+python3 labs/access-review/review.py
+python3 -m unittest discover -s labs/access-review/tests -v
+```
+
+Compare the four items that need investigation with the single approved exception. For a different type of decision, see the [remediation meeting brief](labs/remediation/docs/weekly-brief.md).
+
+To test the project generator and portfolio checks separately, run `python3 -m unittest discover -s tools -v` from the repository root.
 
 ## What the evidence covers
 
@@ -37,7 +49,7 @@ The Linux exercise runs locally on synthetic content. The queue simulates decisi
 Use one folder per project so its tests, inputs and instructions stay together. The repository can hold identity, cloud, Linux and infrastructure labs without changing the existing examples.
 
 ```sh
-python3 tools/new_lab.py access-reviews "Access reviews"
+python3 tools/new_lab.py backup-restore "Backup and restore"
 ```
 
-The example creates a local draft under `labs/access-reviews/` without overwriting existing work. Complete the [project template](templates/lab.md), add a meaningful test and an example using fictional data, then add a row to the index. Review the [publication checklist](CONTRIBUTING.md) before sharing.
+The example creates a local draft under `labs/backup-restore/` without overwriting existing work. Complete the [project template](templates/lab.md), add a meaningful test and an example using fictional data, then add a row to the index. Review the [publication checklist](CONTRIBUTING.md) before sharing. The [reviewed index](portfolio/) controls the automatic list of labs on the portfolio site.

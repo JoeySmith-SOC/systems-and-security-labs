@@ -1,6 +1,6 @@
 # Systems and Security Labs
 
-**Joseph Smith** · [Résumé and interactive projects](https://joey-smith-security.helgon.chatgpt.site)
+**Joseph Smith** · [Résumé and interactive projects](https://joeydunham.com)
 
 A collection of small, reproducible IT infrastructure and security projects. Each entry starts with a decision, shows what changed and explains how to check the result.
 

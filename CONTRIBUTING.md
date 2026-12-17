@@ -17,7 +17,7 @@ The optional generator uses only the Python standard library. Run `python3 tools
 
 ## Before publishing
 
-1. Keep private notes, secrets, identifiers, personal documents, screenshots, real logs and exports outside the checkout. Never rely on an ignore pattern alone.
+1. Keep private notes, secrets, identifiers, personal documents, raw screenshots, real logs and exports outside the checkout. Never rely on an ignore pattern alone. Only individually reviewed, irreversibly redacted publication PNGs may be added to the [designated Project 000 screenshot folder](published-evidence/project-000/screenshots/); follow its publication gate. All other screenshot locations remain excluded.
 2. Re-run the documented commands as an ordinary user. Verify all examples and links.
 3. Link the completed lab from the root index. Avoid publishing placeholder work.
 4. Stage specific reviewed paths only. Check `git status --short`, `git diff --cached --stat` and `git diff --cached`.

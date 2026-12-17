@@ -17,3 +17,8 @@ reports/
 *.pdf
 *.xlsx
 *.zip
+
+# Only individually reviewed Project 000 publication screenshots.
+/published-evidence/project-000/screenshots/*
+!/published-evidence/project-000/screenshots/README.md
+!/published-evidence/project-000/screenshots/P000-*.png
